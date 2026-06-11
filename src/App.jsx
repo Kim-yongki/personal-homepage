@@ -22,7 +22,7 @@ const CONFIG = {
   },
   person: {
     about:
-      "Hi! I’m an M.A. student in Geography at Seoul National University (SNU), studying the impact of transport networks and urban structures on accessibility and industry. My core academic approach is to translate complex urban challenges into tractable problems by developing clear indicators and analytical frameworks for evidence-based decision-making. My current research interest lies in how to weave efficient, sustainable and affordable logistics into the urban syntax and how urban morphology shapes urban transport equity",
+      "Hi! I’m an incoming Ph.D. student in Geography at OSU, starting this August. I study the impact of transport networks and urban structures on accessibility, with a particular interest in logistics and real estate. My core academic approach is to translate complex urban challenges into tractable problems by developing clear indicators and analytical frameworks for evidence-based decision-making.",
     location: "Seoul, South Korea",
     emails: ["pauluhill74@gmail.com", "pauluhill@snu.ac.kr"],
     links: {
