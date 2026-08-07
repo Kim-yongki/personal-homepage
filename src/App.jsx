@@ -8,7 +8,7 @@ const CONFIG = {
     fontFamily: `'Times New Roman', Times, serif`,
     profileImage: "./profile image.jpg", // Relative to /public directory
     cvUrl:
-      "https://drive.google.com/file/d/1y6qNMvp16ZrmA4EqHIb09fLoe-ipbIov/view?usp=drive_link",
+      "https://1drv.ms/b/c/6307a90f53f03497/IQBnKq-dSqlfTbxNKD9Mt50CAZMUj5nCwnreWK9VqDvL9jE?e=ChruhK",
   },
   hero: {
     title: "Urban Kinetics: \n Anatomy of City Networks",
@@ -22,7 +22,7 @@ const CONFIG = {
   },
   person: {
     about:
-      "Hi! I’m an incoming Ph.D. student in Geography at OSU, starting this August. I study the impact of transport networks and urban structures on accessibility, with a particular interest in logistics and real estate. My core academic approach is to translate complex urban challenges into tractable problems by developing clear indicators and analytical frameworks for evidence-based decision-making.",
+      "Hi! I’m a Ph.D. student in Geography at OSU. I study the impact of transport networks and urban structures on accessibility. My core academic approach is to translate complex urban challenges into tractable problems by developing clear indicators and analytical frameworks for evidence-based decision-making.",
     location: "Seoul, South Korea",
     emails: ["pauluhill74@gmail.com", "pauluhill@snu.ac.kr"],
     links: {
