@@ -8,7 +8,7 @@ const CONFIG = {
     fontFamily: `'Times New Roman', Times, serif`,
     profileImage: "./profile image.jpg", // Relative to /public directory
     cvUrl:
-      "https://1drv.ms/b/c/6307a90f53f03497/IQBnKq-dSqlfTbxNKD9Mt50CAZMUj5nCwnreWK9VqDvL9jE?e=ChruhK",
+      "https://drive.google.com/file/d/1y6qNMvp16ZrmA4EqHIb09fLoe-ipbIov/view?usp=sharing",
   },
   hero: {
     title: "Urban Kinetics: \n Anatomy of City Networks",
