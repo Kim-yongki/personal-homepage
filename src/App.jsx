@@ -22,7 +22,7 @@ const CONFIG = {
   },
   person: {
     about:
-      "Hi! I’m a Ph.D. student in Geography at the Ohio State University. I study the impact of transport networks and urban structures on accessibility. My core academic approach is to translate complex urban challenges into tractable problems by developing clear indicators and analytical frameworks for evidence-based decision-making.",
+      "Hi! I’m a Ph.D. student in Geography at the Ohio State University. I study the impact of transport networks and urban structures on accessibility. My research focuses on how transportation networks shape accessibility, developing path-based analytical frameworks to trace how movement is routed across multimodal systems.",
     location: "Seoul, South Korea",
     emails: ["pauluhill74@gmail.com", "kim.10207@osu.edu"],
     links: {
