@@ -287,7 +287,7 @@ const DATA = {
       url: "",
       tags: ["Linear city", "Accessibility", "Network analysis"],
       publishedRef:
-        "what-defines-a-linear-city-examining-accessibility-premises-with-novel-flow-based-indices",
+        "what-defines-the-linear-city-examining-accessibility-premises-with-novel-flow-based-linearity-indices",
       publishedLabel: "Published",
       highlights: {},
     },
@@ -310,7 +310,7 @@ const DATA = {
       url: "",
       tags: ["Linear city", "Accessibility", "Equity"],
       publishedRef:
-        "what-defines-a-linear-city-examining-accessibility-premises-with-novel-flow-based-indices",
+        "what-defines-the-linear-city-examining-accessibility-premises-with-novel-flow-based-linearity-indices",
       publishedLabel: "Published",
       highlights: {},
     },
