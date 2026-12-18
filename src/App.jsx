@@ -49,19 +49,19 @@ const CONFIG = {
 const DATA = {
   publications: [
     {
-      year: 2025,
+      year: 2026,
       title:
-        "What Defines a Linear City? Examining Accessibility Premises with Novel Flow-Based Indices",
-      venue: "[Under Review]",
-      url: "",
+        "What defines the linear city? Examining accessibility premises with novel flow-based linearity indices",
+      venue: "Environment and Planning B: Urban Analytics and City Science (OnlineFirst)",
+      url: "https://doi.org/10.1177/23998083261500494",
       tags: ["Linear city", "Accessibility", "Index development"],
       highlights: {
         html: `
-        <p>To test the prevailing assumption that linear road configurations improve accessibility and equity, we developed two flow-based linearity indices and applied them to 65 cities in South Korea.</p>
+        <p>We tested whether linear street networks improve accessibility by applying two flow-based linearity indices to 60 South Korean cities.</p>
         <ul>
-          <li><b>Methodology.</b> Defined the Morphological Linearity Index (MLI) and the Structural Linearity Index (SLI), and analyzed their correlation with accessibility in small and mid-sized cities.</li>
-          <li><b>Findings.</b> Higher MLI was associated with lower mean detour rates but slightly longer average trip distances, whereas higher SLI corresponded to higher detour rates and greater detour inequality.</li>
-          <li><b>Implications.</b> The results suggest that a linear urban form is not inherently efficient or equitable; benefits materialize only when it is coupled with capacity-rich trunk corridors (e.g., fast regional rail) and careful corridor design.</li>
+          <li><b>Methodology.</b> The Morphological Linearity Index (MLI) measures how strongly trips align along a single axis. The Structural Linearity Index (SLI) measures how strongly routes converge on shared street segments.</li>
+          <li><b>Findings.</b> Higher MLI was associated with lower mean detour rates but not shorter average trips. Higher SLI was associated with higher detour rates and longer trips.</li>
+          <li><b>Implications.</b> Corridor-centered street networks alone do not guarantee efficient or equitable accessibility.</li>
         </ul>`,
         images: [
           { src: "figures/MLI.png", caption: "Morphological Linearity Index (MLI)" },
