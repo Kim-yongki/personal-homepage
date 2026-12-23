@@ -257,7 +257,7 @@ const DATA = {
         "Logistics Facility Location in the Seoul Metropolitan Area from a Transport-Chain Perspective: Fulfillment-Based Parcel Delivery and Proximity Logistics",
       venue: "Korean Geography Conference, Seoul (Jun. 19–20)",
       descr: "Co-authored with Jungyul Sohn; listed in the conference program for June 20.",
-      url: "https://www.kgeography.or.kr/boards/notice/41144/detail/news/notice/",
+      url: "",
       tags: ["Urban logistics", "Fulfillment", "Facility location"],
       publishedRef:
         "proximity-logistics-in-the-seoul-metropolitan-area-amid-the-growth-of-fulfillment-logistics-changes-in-the-transport-chain-and-logistics-space",
