@@ -259,6 +259,8 @@ const DATA = {
       descr: "Co-authored with Jungyul Sohn; listed in the conference program for June 20.",
       url: "https://www.kgeography.or.kr/boards/notice/41144/detail/news/notice/",
       tags: ["Urban logistics", "Fulfillment", "Facility location"],
+      publishedRef:
+        "proximity-logistics-in-the-seoul-metropolitan-area-amid-the-growth-of-fulfillment-logistics-changes-in-the-transport-chain-and-logistics-space",
       highlights: {},
     },
     {
