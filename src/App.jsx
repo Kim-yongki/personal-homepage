@@ -252,10 +252,20 @@ const DATA = {
 
   talks: [
     {
+      year: 2026,
+      title:
+        "Logistics Facility Location in the Seoul Metropolitan Area from a Transport-Chain Perspective: Fulfillment-Based Parcel Delivery and Proximity Logistics",
+      venue: "Korean Geography Conference, Seoul (Jun. 19–20)",
+      descr: "Co-authored with Jungyul Sohn; listed in the conference program for June 20.",
+      url: "https://www.kgeography.or.kr/boards/notice/41144/detail/news/notice/",
+      tags: ["Urban logistics", "Fulfillment", "Facility location"],
+      highlights: {},
+    },
+    {
       year: 2025,
       title:
         "Equity of Detour Costs in Road Networks Based on the Principle of Equal Sacrifice",
-      venue: "Korean Geography Conference, Seoul (Jul. 27–28)",
+      venue: "Korean Geography Conference, Seoul (Jun. 27–28)",
       url: "",
       tags: ["Detour cost", "Equity"],
       publishedRef:
@@ -267,7 +277,7 @@ const DATA = {
       year: 2025,
       title:
         "Dual-Spatial Cross Validation for Machine Learning–Based Origin–Destination Prediction: A Case Study of Parcel Flow",
-      venue: "Korean Geography Conference, Seoul (Jul. 27–28)",
+      venue: "Korean Geography Conference, Seoul (Jun. 27–28)",
       url: "",
       tags: ["OD", "Spatial CV", "ML"],
       highlights: {
@@ -318,7 +328,7 @@ const DATA = {
       year: 2024,
       title:
         "Detecting Urban Development Axes: Development and Application of a Social Network–Based Clustering Methodology",
-      venue: "Korean Geographical Society Annual Meeting, Seoul (Jul. 27–28)",
+      venue: "Korean Geographical Society Annual Meeting, Seoul (Jun. 27–28)",
       url: "",
       tags: ["Urban development axes", "Clustering", "SNA"],
       highlights: {
