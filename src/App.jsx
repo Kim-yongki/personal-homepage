@@ -72,12 +72,12 @@ const DATA = {
       },
     },
     {
-      year: 2025,
+      year: 2026,
       title:
         "Proximity Logistics in the Seoul Metropolitan Area amid the Growth of Fulfillment Logistics: Changes in the Transport Chain and Logistics Space",
       venue: "M.A. Thesis, Seoul National University",
       url: "",
-      tags: ["Thesis", "Linear city", "Accessibility"],
+      tags: ["Thesis", "Urban logistics", "Fulfillment"],
       highlights: {
         html: `
         <p>This thesis quantified how fulfillment-based delivery reshaped logistics space in the Seoul Capital Area (SCA) and where transport and detour costs concentrated along supply chains.</p>
@@ -129,8 +129,8 @@ const DATA = {
         <p>By interpreting the Q-commerce industry as a retail format in which sellers bear delivery costs, changes in retail locational patterns driven by last-mile logistics were analyzed.</p>
         <ul>
           <li><b>Methodology.</b> Modified network centrality indices to measure multi-location brand centrality, and analyzed locational patterns by retail category.</li>
-          <li><b>Findings 1.</b> Q-commerce fulfillment centers tended to locate in lower-rent subcenters while still exhibiting superior centrality (accessibility) relative to offline retail.</li>
-          <li><b>Findings 2.</b> Quick-commerce facilities generate more alley-level flows, resulting in negative externalities related to truck traffic, than brick-and-mortar retail located on main streets.</li>
+          <li><b>Findings 1.</b> The sampled quick-commerce brand showed relatively high road-network closeness at short range; its ranking varied with catchment size and the retailers used for comparison.</li>
+          <li><b>Findings 2.</b> Modeled routes for that brand and supermarket chains highlighted smaller local streets, whereas routes for hypermarkets and department stores highlighted major roads.</li>
           <li><b>Implications.</b> The results indicate a shift in retail spatial structure; driven by the rising importance of delivery: from agglomeration around main streets toward optimization-oriented distributed siting.</li>
         </ul>`,
         images: [
